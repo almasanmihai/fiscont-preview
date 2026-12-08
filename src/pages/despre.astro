@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import TeamLedger from '../components/TeamLedger.astro';
+const values = [
+  'Integritate',
+  'Transparență',
+  'Calitate',
+  'Orientare către client',
+  'Flexibilitate',
+  'Noutate',
+  'Servicii complete',
+];
+---
+
+<Base
+  title="Despre noi | Fiscont"
+  description="Fiscont Expert Consulting Solution SRL: activă din 2012, membru CECCAR, echipă de contabili, economiști și specialiști în resurse umane."
+  section="despre"
+>
+  <PageHead
+    crumb="Despre noi"
+    h1="Oamenii din spatele cifrelor."
+    lead="Fondată în 2012 de Gabriela Dacu, cu peste 20 de ani de experiență în contabilitate, FISCONT oferă soluții contabile și fiscale clare, adaptate realității fiecărei afaceri."
+  >
+    <p class="lead">
+      Credem în parteneriate construite pe încredere și transparență, în care expertiza se
+      îmbină cu grija față de oameni și susținerea antreprenorilor în deciziile care contează.
+    </p>
+    <aside class="sheet" slot="aside" aria-labelledby="fisa-despre">
+      <div class="sheet-title">
+        <h2 id="fisa-despre">Fișa firmei</h2>
+        <span>date publice</span>
+      </div>
+      <dl>
+        <div class="row"><dt>Denumire</dt><dd>Fiscont Expert Consulting Solution SRL</dd></div>
+        <div class="row"><dt>CUI</dt><dd>30138979</dd></div>
+        <div class="row"><dt>Nr. Reg. Com.</dt><dd>J2012001192237</dd></div>
+        <div class="row">
+          <dt>Sediu social</dt>
+          <dd>Str. Smîrdan nr. 30, Bragadiru, jud. Ilfov</dd>
+        </div>
+        <div class="row"><dt>Înființare</dt><dd>2012</dd></div>
+        <div class="row total">
+          <dt>CECCAR</dt>
+          <dd>Autorizația nr. 8032, filiala Ilfov</dd>
+        </div>
+      </dl>
+      <p class="note">
+        Statutul de membru se poate verifica pe{' '}
+        <a href="https://ceccar.ro/ro/?page_id=97">ceccar.ro</a>.
+        Protecția datelor: Luminița Gazi.
+      </p>
+    </aside>
+  </PageHead>
+
+  <section class="section" aria-labelledby="cum-lucram">
+    <div class="wrap text">
+      <h2 id="cum-lucram">Cum începe colaborarea</h2>
+      <ol class="steps">
+        <li>
+          <div>
+            <b>Ne cunoaștem</b>Discutăm despre afacerea ta, documente și priorități.
+          </div>
+        </li>
+        <li>
+          <div>
+            <b>Preluăm evidența</b>Preluăm documentele și verificăm situația contabilă existentă.
+          </div>
+        </li>
+        <li>
+          <div>
+            <b>Ne ocupăm de contabilitate</b>Gestionăm documentele și declarațiile fiscale, cu
+            respectarea termenelor.
+          </div>
+        </li>
+        <li>
+          <div>
+            <b>Rămânem în contact</b>Îți explicăm rezultatele și te ajutăm să înțelegi ce urmează,
+            fiscal și financiar.
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section tinted" aria-labelledby="valori">
+    <div class="wrap split">
+      <div>
+        <h2 id="valori">Ce ne ghidează</h2>
+        <p style="margin-top:.6em;max-width:52ch">
+          Credem că expertiza contează cu adevărat atunci când transformă informațiile complexe în
+          explicații clare, utile și ușor de aplicat.
+        </p>
+        <ul class="values" style="margin-top:var(--sp-3)">
+          {values.map((v) => <li>{v}</li>)}
+        </ul>
+      </div>
+      <figure class="quote">
+        <blockquote>
+          <q>
+            Cred în puterea cifrelor bine înțelese. Ele pot schimba modul în care îți conduci
+            afacerea.
+          </q>
+        </blockquote>
+        <figcaption>
+          <b>Gabriela Dacu</b>
+          <span class="muted small">
+            fondator Fiscont
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="team on-blue" id="echipa" aria-labelledby="h-echipa">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-echipa">Echipa</h2>
+        <p>Fotografiile și prezentările sunt ale oamenilor reali care lucrează la Fiscont.</p>
+      </div>
+      <TeamLedger label="Echipa Fiscont" lastCol="Pe scurt" bios={true} />
+    </div>
+  </section>
+</Base>
