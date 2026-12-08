@@ -74,6 +74,35 @@ const structured = jsonLd ? [business, jsonLd] : business;
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" href={assetUrl('sitemap-index.xml')} />
+    {/* Fonturi pe first paint: reduc CLS pe mobil (titluri Poppins + text DM Sans, incl. diacritice). */}
+    <link
+      rel="preload"
+      href={assetUrl('assets/fonts/poppins-600-latin.woff2')}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href={assetUrl('assets/fonts/poppins-600-latin-ext.woff2')}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href={assetUrl('assets/fonts/dm-sans-latin.woff2')}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href={assetUrl('assets/fonts/dm-sans-latin-ext.woff2')}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href={assetUrl('assets/fonts.css')} />
     <link rel="stylesheet" href={assetUrl('assets/styles.css')} />
     <script type="application/ld+json" set:html={JSON.stringify(structured).replace(/</g, '\\u003c')} />
