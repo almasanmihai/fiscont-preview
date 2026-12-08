@@ -7,7 +7,7 @@ author: Gabriela Dacu
 authorRole: Fondator și CEO
 ---
 
-![Dosare și hârtii pe un birou, cu întrebarea: Tu când ai analizat ultima dată „indicatorii de bord” ai afacerii tale alături de contabilul tău?](/uploads/conta.png)
+![Dosare și hârtii pe un birou, cu întrebarea: Tu când ai analizat ultima dată „indicatorii de bord” ai afacerii tale alături de contabilul tău?](/uploads/conta.webp)
 
 Ultimele două luni au fost, ca în fiecare an, un maraton contracronometru în biroul nostru. S-a lucrat intens la finalizarea situațiilor financiare anuale. Deși ne-am organizat din timp, am stabilit priorități și am lucrat pe obiective clare, luna mai a rămas aceeași perioadă extrem de încărcată.
 

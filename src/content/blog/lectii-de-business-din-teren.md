@@ -8,7 +8,7 @@ authorRole: 'CEO '
 draft: false
 ---
 
-![Portretul unei femei cu ochelari, sprijinită de o tablă cu notițe](/uploads/postari_FB-4.png)
+![Portretul unei femei cu ochelari, sprijinită de o tablă cu notițe](/uploads/postari_FB-4.webp)
 
 ## Despre relații de business, feedback și lecțiile pe care le descoperim atunci când suntem cu adevărat prezenți.
 

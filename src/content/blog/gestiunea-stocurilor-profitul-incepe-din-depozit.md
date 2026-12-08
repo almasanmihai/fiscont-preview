@@ -7,7 +7,7 @@ author: Gabriela Dacu
 authorRole: Expert contabil & fondator FISCONT
 ---
 
-![Calculator, pix și rapoarte contabile cu tabele și grafice pe un birou](/uploads/gestiunea-stocurilor.png)
+![Calculator, pix și rapoarte contabile cu tabele și grafice pe un birou](/uploads/gestiunea-stocurilor.webp)
 
 Pentru orice afacere care lucrează cu marfă, materii prime sau producție, gestiunea stocurilor reprezintă un pilon central de control financiar și operațional.
 
