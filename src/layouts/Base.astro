@@ -43,6 +43,14 @@ const business = {
     '@type': 'PostalAddress',
     streetAddress: 'Bd. Unirii nr. 64, Bloc K4, scara 4, etaj 3',
     addressLocality: 'București',
+    addressRegion: 'București',
+    addressCountry: 'RO',
+  },
+  legalAddress: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Str. Smîrdan nr. 30',
+    addressLocality: 'Bragadiru',
+    addressRegion: 'Ilfov',
     addressCountry: 'RO',
   },
   openingHoursSpecification: {
@@ -54,6 +62,7 @@ const business = {
   sameAs: ['https://fiscontprint.ro/', 'https://tcasafework.ro/'],
 };
 const structured = jsonLd ? [business, jsonLd] : business;
+const isHome = here === home || here === '/';
 ---
 
 <!doctype html>
@@ -103,6 +112,17 @@ const structured = jsonLd ? [business, jsonLd] : business;
       type="font/woff2"
       crossorigin
     />
+    {
+      isHome ? (
+        <link
+          rel="preload"
+          href={assetUrl('assets/hero.webp')}
+          as="image"
+          type="image/webp"
+          fetchpriority="high"
+        />
+      ) : null
+    }
     <link rel="stylesheet" href={assetUrl('assets/fonts.css')} />
     <link rel="stylesheet" href={assetUrl('assets/styles.css')} />
     <script type="application/ld+json" set:html={JSON.stringify(structured).replace(/</g, '\\u003c')} />

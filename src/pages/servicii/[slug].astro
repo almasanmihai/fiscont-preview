@@ -10,9 +10,21 @@ export function getStaticPaths() {
 }
 
 const { service: s } = Astro.props;
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: s.faqs.map(({ q, a }) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: a,
+    },
+  })),
+};
 ---
 
-<Base title={`${s.title} | Fiscont`} description={s.description} section="servicii">
+<Base title={`${s.title} | Fiscont`} description={s.description} section="servicii" jsonLd={faqLd}>
   <PageHead
     crumb={`<a href="${withBase('servicii')}">Servicii</a> / ${s.title}`}
     h1={s.title}
